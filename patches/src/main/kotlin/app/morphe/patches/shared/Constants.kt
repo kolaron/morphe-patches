@@ -18,4 +18,16 @@ object Constants {
             ),
         )
     )
+
+    val COMPATIBILITY_GYMRAT = Compatibility(
+        name = "GymRat",
+        packageName = "com.sudetechstudio.gymrat",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0x121212, // Icon color in Morphe Manager
+        targets = listOf(
+            AppTarget(
+                version = "1.1.2.1"
+            ),
+        )
+    )
 }

@@ -4,7 +4,7 @@
 
 A small, curated set of Morphe patches.
 
-This repository currently contains a single patch for **IDOS**, focused on improving the app experience by removing ads.
+This repository currently contains patches for **IDOS** (ad removal) and **GymRat** (premium feature unlock).
 
 ## Patches list
 
