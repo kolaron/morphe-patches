@@ -1,3 +1,11 @@
+# [1.1.0](https://github.com/kolaron/morphe-patches/compare/v1.0.0...v1.1.0) (2026-12-28)
+
+
+### Features
+
+* **gymrat:** add Unlock premium patch ([612de5c](https://github.com/kolaron/morphe-patches/commit/612de5c24447eba5b0aa2705d93937a781c09cfd))
+* **gymrat:** update unlock premium patch for 1.1.6 ([3efa3cf](https://github.com/kolaron/morphe-patches/commit/3efa3cf917cea550548f883a0c19e27dc442dec7))
+
 # 1.0.0 (2026-05-15)
 
 
