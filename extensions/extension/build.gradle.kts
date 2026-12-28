@@ -4,4 +4,5 @@ extension {
 
 android {
     namespace = "app.template.extension"
+    compileSdk = 36
 }

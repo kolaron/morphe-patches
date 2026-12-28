@@ -26,7 +26,7 @@ object Constants {
         appIconColor = 0x121212, // Icon color in Morphe Manager
         targets = listOf(
             AppTarget(
-                version = "1.1.2.1"
+                version = "1.1.6"
             ),
         )
     )

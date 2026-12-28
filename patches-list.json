@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "v1.0.0",
   "patches": [
     {
       "name": "Disable ads",
@@ -17,6 +17,31 @@
           "targets": [
             {
               "version": "3.8.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks GymRat Premium features.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.sudetechstudio.gymrat",
+          "name": "GymRat",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#121212",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.1.6",
               "isExperimental": false,
               "minSdk": null,
               "description": null

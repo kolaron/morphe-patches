@@ -9,7 +9,7 @@ This repository currently contains patches for **IDOS** (ad removal) and **GymRa
 ## Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/kolaron/morphe-patcher/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;1 patches total
+> **[v1.0.0](https://github.com/kolaron/morphe-patcher/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;2 patches total
 <details open>
 <summary>📦 IDOS&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -22,6 +22,21 @@ This repository currently contains patches for **IDOS** (ad removal) and **GymRa
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Disable ads](#disable-ads) | Disables ads in Mafra AdView. |  |
+
+</details>
+
+<details open>
+<summary>📦 GymRat&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 1.1.6 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock premium](#unlock-premium) | Unlocks GymRat Premium features. |  |
 
 </details>
 
